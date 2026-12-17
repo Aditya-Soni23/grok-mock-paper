@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Paper 2027",
+      "hasCanvas": false,
+      "bodyTextLen": 1535,
+      "bodyTextHash": "b3290afc5fed1a7571c428405b99656212d4f823de774548961ecc2811e6de8d",
+      "bodyTextPrefix": "Paper 2027 JEE Main · predicted shift Brief Evidence Paper & sol",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Paper 2027",
+      "hasCanvas": false,
+      "bodyTextLen": 1508,
+      "bodyTextHash": "7a7c7582c2e3f83429a3f27577577c7e73777f6d918f6755ccd475685eeacfd4",
+      "bodyTextPrefix": "Paper 2027 Brief Evidence Paper & solutions Sit the paper JEE Ma",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
